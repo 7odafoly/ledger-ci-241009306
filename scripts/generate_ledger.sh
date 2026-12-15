@@ -72,3 +72,4 @@ for category in $(printf '%s\n' "${!category_transactions[@]}" | sort); do
 
     echo "-$category: $count transactions (\$$approved approved, $category_issue_count issues) [$status]"
 done
+CARD_NUMBER=4111-2222-3333-4444
